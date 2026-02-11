@@ -1,0 +1,18 @@
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\bin\Debug\LORENA-DURAN.mdf
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\bin\Debug\LORENA-DURAN_log.ldf
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\bin\Debug\CRUD sencillo.exe.config
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\bin\Debug\CRUD sencillo.exe
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\bin\Debug\CRUD sencillo.pdb
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\bin\Debug\EntityFramework.dll
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\bin\Debug\EntityFramework.xml
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\obj\Debug\CRUD sencillo.csproj.AssemblyReference.cache
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\obj\Debug\CRUD_sencillo.InventarioProductos.resources
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\obj\Debug\CRUD_sencillo.Properties.Resources.resources
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\obj\Debug\CRUD sencillo.csproj.GenerateResource.cache
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\obj\Debug\CRUD sencillo.csproj.CoreCompileInputs.cache
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\obj\Debug\CRUD sen.18872B23.Up2Date
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\obj\Debug\CRUD sencillo.exe
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\obj\Debug\CRUD sencillo.pdb
+C:\Users\asisc\OneDrive\Documentos\CAFAM\Proyectos de programacion\CRUD sencillo\CRUD sencillo\obj\Debug\CRUD sencillo.exe.config
